@@ -1,0 +1,6 @@
+Student_ID,Name,Gender,Year,Attendance,CGPA,Hostel,Department_AI,Department_AIML,Department_CSE,Department_DS
+101,Rahul,1,2,0.7857142857142857,0.4285714285714282,1,0,0,1,0
+102,Priya,0,3,0.5,0.8571428571428564,0,1,0,0,0
+103,Amit,1,1,1.0,0.6428571428571429,1,0,1,0,0
+104,Sneha,0,2,0.0,0.0,0,0,0,1,0
+105,Arjun,1,4,0.6428571428571429,1.0,1,0,0,0,1

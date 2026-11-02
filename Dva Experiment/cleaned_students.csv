@@ -1,0 +1,6 @@
+Student_ID,Name,Gender,Department,Year,Attendance,CGPA,Hostel
+101,Rahul,Male,CSE,2,92,8.5,Yes
+102,Priya,Female,AI,3,88,9.1,No
+103,Amit,Male,AIML,1,95,8.8,Yes
+104,Sneha,Female,CSE,2,81,7.9,No
+105,Arjun,Male,DS,4,90,9.3,Yes
